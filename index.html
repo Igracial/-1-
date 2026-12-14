@@ -7,15 +7,31 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="card">
-    <h1>Привет, это мой сайт</h1>
-    <p>Страница собрана в Visual Studio Code с помощью HTML и CSS.</p>
-    <a class="btn" href="#contacts">Контакты</a>
-  </main>
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Разделы</h3>
+      <a href="#home">Главная</a>
+      <a href="#Types of chinchillas">Виды шиншилл</a>
+      <a href="#Interesting facts about chinchillas">Интересеные факты о шиншиллах</a>
+    </aside>
 
-  <section id="contacts" class="card">
-    <h2>Контакты</h2>
-    <p>Напишите мне: roma.om.21@bk.ru</p>
-  </section>
+    <div class="content">
+      <main id="home" class="card">
+        <h1>Сайт посвященный шиншиллам</h1>
+        <p>Главный фанат шиншилл zeno</p>
+        <a class="btn" href="#contacts">Контакты</a>
+      </main>
+
+      <section id="about" class="card">
+        <h2>п</h2>
+        <p>е.</p>
+      </section>
+
+      <section id="contacts" class="card">
+        <h2>Контакты</h2>
+        <p>Напишите мне: example@mail.com</p>
+      </section>
+    </div>
+  </div>
 </body>
 </html>
